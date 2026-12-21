@@ -48,7 +48,7 @@ A good route for level 3 after you place the bridge: start on the south bank and
 ## How to run
 
 1. Install **Lens Studio 5.25** or newer.
-2. Clone this repository and open `EulersTable.esproj`.
+2. Clone this repository (`git clone https://github.com/zaten54/eulers-table-specs.git`) and open `EulersTable.esproj`.
 3. In the Preview panel, choose a Spectacles device and an interactive preview (for example *Sunlit Room*). Click to pinch and drag to grab.
 4. To try it on Spectacles, pair your device and use **Preview Lens / Send to Spectacles**.
 
